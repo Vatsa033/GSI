@@ -35,6 +35,20 @@
 .footer-brand img{width:auto;height:100px;max-width:170px;object-fit:contain;filter:none!important;background:#fff;padding:5px}
 @media(max-width:1000px){.brand img{height:64px}.sport-focus-grid{grid-template-columns:repeat(2,1fr)}.positioning-inner{grid-template-columns:1fr;gap:25px}}
 @media(max-width:720px){.brand{min-width:130px}.brand img{height:56px;max-width:135px}.sport-focus-grid{grid-template-columns:1fr}.sport-focus-card{min-height:185px}.positioning-band{padding:65px 0}.cap-card.abstract-card{min-height:230px}.footer-brand img{height:86px}}
+
+/* Store visibility on the main site */
+.desktop-nav a.nav-store{background:var(--orange);color:#fff;padding:11px 17px;border-radius:2px;line-height:1;box-shadow:0 5px 16px rgba(243,107,50,.18)}
+.desktop-nav a.nav-store:after{display:none}
+.desktop-nav a.nav-store:hover{background:#df5622;transform:translateY(-1px)}
+.desktop-nav a.nav-store span{margin-left:7px}
+.home-store-feature{background:linear-gradient(115deg,#071b2a,#0b2638 65%,#123b52);color:#fff;padding:76px 0;border-top:4px solid var(--orange)}
+.home-store-inner{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.home-store-inner h2{font-size:clamp(34px,4.2vw,55px);letter-spacing:-2px;line-height:1.05}
+.home-store-inner h2 em{color:var(--orange);font-style:normal}
+.home-store-inner p{color:#b6c7d0;max-width:590px;font-size:14px;line-height:1.8;margin:20px 0 0}
+.home-store-inner .eyebrow{color:#f3bd75}
+@media(max-width:720px){.desktop-nav a.nav-store{padding:13px 0;background:transparent;color:var(--orange);box-shadow:none;border-radius:0}.home-store-feature{padding:58px 0}.home-store-inner{align-items:flex-start;flex-direction:column;gap:25px}}
+
 </style>
 
 <style>
@@ -217,7 +231,7 @@ html.gsi-motion-ready .approach-line.gsi-line-in>div{opacity:1;transform:transla
   <div class="wrap nav-row">
     <a class="brand" href="#top" aria-label="Global Sports International home"><img loading="eager" decoding="async" src="gsi-logo.jpg" alt="Global Sports International — Play Grow Inspire"></a>
     <nav class="desktop-nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#sports">Sports</a><a href="#solutions">Solutions</a><a href="#markets">Markets</a><a href="#approach">Approach</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#sports">Sports</a><a href="#solutions">Solutions</a><a href="#markets">Markets</a><a class="nav-store" href="store.html">Store <span>↗</span></a><a href="#approach">Approach</a><a href="#contact">Contact</a>
     </nav>
     <button class="menu-toggle" aria-label="Open menu">☰</button>
   </div>
@@ -231,7 +245,7 @@ html.gsi-motion-ready .approach-line.gsi-line-in>div{opacity:1;transform:transla
     <div class="eyebrow light">GLOBAL SPORTS INTERNATIONAL</div>
     <h1>Play with purpose.<br><em>Move sport forward.</em></h1>
     <p>Sports equipment, sporting solutions and specialist applications for India and Oman.</p>
-    <div class="hero-actions"><a class="btn orange" href="#sports">Explore Sports <span>→</span></a><a class="btn ghost" href="#experience">Our Experience <span>↗</span></a></div>
+    <div class="hero-actions"><a class="btn orange" href="store.html">Visit Store <span>↗</span></a><a class="btn ghost" href="#sports">Explore Sports <span>→</span></a><a class="btn ghost" href="#experience">Our Experience <span>↗</span></a></div>
   </div>
   <div class="hero-meta wrap"><span>01 / GSI</span><span class="hero-line"></span><span>PLAY · GROW · INSPIRE</span></div>
 </section>
@@ -264,7 +278,12 @@ html.gsi-motion-ready .approach-line.gsi-line-in>div{opacity:1;transform:transla
   </div>
 </section>
 
-
+<section class="home-store-feature">
+  <div class="wrap home-store-inner">
+    <div><div class="eyebrow gold">THE GSI STORE</div><h2>Find the right equipment<br><em>for the way you play.</em></h2><p>Our online product store is being prepared. The catalogue will be added here as soon as the product range is finalised.</p></div>
+    <a class="btn orange" href="store.html">Explore the Store <span>↗</span></a>
+  </div>
+</section>
 
 <section id="solutions" class="motion-story">
   <div class="wrap">
@@ -302,7 +321,7 @@ html.gsi-motion-ready .approach-line.gsi-line-in>div{opacity:1;transform:transla
 </main>
 
 <footer>
-  <div class="wrap footer-top"><div class="footer-brand"><div class="footer-logo-box"><img loading="eager" decoding="async" src="gsi-logo.jpg" alt="Global Sports International"></div><p>A Jagwani Group company<br>Play · Grow · Inspire</p></div><div><h4>EXPLORE</h4><a href="#about">About GSI</a><a href="#sports">Sports &amp; Equipment</a><a href="#solutions">Solutions</a><a href="#markets">Markets</a></div><div><h4>AREAS OF FOCUS</h4><a href="#sports">Golf</a><a href="#sports">Athletics</a><a href="#sports">Organised Sport</a><a href="#sports">Positioning &amp; Tracking</a></div><div><h4>MARKETS</h4><p>India<br>Oman</p><p>Contact information to be confirmed.</p></div></div>
+  <div class="wrap footer-top"><div class="footer-brand"><div class="footer-logo-box"><img loading="eager" decoding="async" src="gsi-logo.jpg" alt="Global Sports International"></div><p>A Jagwani Group company<br>Play · Grow · Inspire</p></div><div><h4>EXPLORE</h4><a href="#about">About GSI</a><a href="#sports">Sports &amp; Equipment</a><a href="#solutions">Solutions</a><a href="#markets">Markets</a><a href="store.html">Store</a></div><div><h4>AREAS OF FOCUS</h4><a href="#sports">Golf</a><a href="#sports">Athletics</a><a href="#sports">Organised Sport</a><a href="#sports">Positioning &amp; Tracking</a></div><div><h4>MARKETS</h4><p>India<br>Oman</p><p>Contact information to be confirmed.</p></div></div>
   <div class="wrap footer-bottom"><span>© Jagwani Group · Global Sports International</span><span>Play. Grow. Inspire.</span></div>
 </footer>
 <div class="media-note"><div class="wrap">Editorial photography is used for illustrative presentation only. Confirm usage rights and replace with GSI-owned or approved brand assets before launch.</div></div>
